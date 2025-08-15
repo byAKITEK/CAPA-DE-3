@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Botão de Acessibilidade</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="acessibilidade-container">
+    <button id="botao-acessibilidade">⚙️</button>
+    <div id="opcoes-acessibilidade" class="opcoes">
+      <button id="aumentar-fonte">A+</button>
+      <button id="diminuir-fonte">A-</button>
+      <button id="alterna-contraste">Contraste</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nobru | Influenciador e Jogador Profissional</title>
+
+    <!-- Fonte personalizada (opcional) -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap CDN (caso necessário) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Ícones Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Seu CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="p-4 bg-dark text-white sticky-top shadow">
+    <nav class="container d-flex justify-content-between align-items-center">
+        <a href="#inicio">
+            <img src="https://static.vecteezy.com/system/resources/previews/016/333/410/non_2x/accessibility-icon-design-free-vector.jpg"
+                 alt="Logo Nobru" class="rounded-circle" height="60" loading="lazy">
+        </a>
+        <ul class="nav">
+            <li class="nav-item"><a class="nav-link text-white fw-semibold" href="#inicio">Início</a></li>
+            <li class="nav-item"><a class="nav-link text-white fw-semibold" href="#Nobru">Sobre</a></li>
+            <li class="nav-item"><a class="nav-link text-white fw-semibold" href="#galeria">Galeria</a></li>
+            <li class="nav-item"><a class="nav-link text-white fw-semibold" href="#contato">Contato</a></li>
+        </ul>
+        <!-- Menu de acessibilidade -->
+        <div id="acessibilidade" class="d-flex gap-2">
+            <button id="botao-acessibilidade" class="btn btn-outline-light fw-bold">Acessibilidade</button>
+            <div id="opcoes-acessibilidade" class="d-none d-flex gap-2">
+                <button id="aumentar-fonte" class="btn btn-light fw-bold" aria-label="Aumentar fonte">A+</button>
+                <button id="diminuir-fonte" class="btn btn-light fw-bold" aria-label="Diminuir fonte">A-</button>
+                <button id="alternar-contraste" class="btn btn-light fw-bold" aria-label="Alternar contraste">
+                    <i class="bi bi-shadows"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <!-- Seção Inicial -->
+    <section id="inicio" class="text-white py-5 bg-black text-center">
+        <div class="container">
+            <h1 class="display-4 fst-italic fw-bold">Boas-vindas ao Nobru</h1>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/NobruFLUXO.jpg/522px-NobruFLUXO.jpg?20241028140239"
+                 class="img-fluid my-4 rounded" width="600" height="300"
+                 alt="Nobru, influenciador de esports">
+            <div>
+                <a href="#Nobru" class="btn btn-primary btn-lg fw-semibold">Quero conhecer!</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre Nobru -->
+    <section id="Nobru" class="py-5 bg-light text-dark">
+        <div class="container d-flex flex-column flex-md-row align-items-start gap-4">
+            <div class="flex-shrink-0 text-center">
+                <img src="https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2022/02/16082251/nobru.png"
+                     alt="Retrato de Nobru" class="rounded-circle shadow" width="200" height="200" loading="lazy">
+            </div>
+            <div>
+                <h2 class="fw-bold">Quem é Nobru?</h2>
+                <p>
+                    <strong>Bruno Goes</strong>, conhecido mundialmente como <strong>Nobru</strong>, nasceu em 23 de março de 2002, na Zona Leste de São Paulo.
+                    Desde muito jovem, demonstrava grande paixão por jogos eletrônicos, jogando em lan houses e celulares básicos. 
+                    Foi no <strong>Free Fire</strong> que encontrou sua verdadeira vocação: com talento excepcional, leitura rápida de jogo e reflexos apurados, se tornou 
+                    rapidamente um dos jogadores mais respeitados da comunidade.
+                </p>
+                <p>
+                    Em 2019, sua carreira decolou ao conquistar o título de <strong>Campeão Mundial</strong> na <strong>Free Fire World Series</strong> com a equipe brasileira. 
+                    Nesse mesmo ano, foi eleito o melhor jogador do mundo, ganhando reconhecimento dentro e fora do universo gamer. 
+                    Ainda em ascensão, Nobru participou da equipe <strong>paiN Gaming</strong>, uma das mais tradicionais do Brasil.
+                </p>
+                <p>
+                    Com carisma, humildade e uma forte conexão com o público, Nobru passou a conquistar milhões de fãs nas redes sociais.
+                    Suas lives, vídeos e aparições em eventos de games ganharam enorme repercussão. Em 2020, ele deu um passo importante ao fundar sua própria 
+                    organização de esports, a <strong>Fluxo</strong>, ao lado do também influenciador <strong>Cerol</strong>.
+                </p>
+                <p>
+                    O Fluxo se consolidou rapidamente como uma potência no cenário competitivo, unindo jogadores talentosos, conteúdos criativos e uma gestão inovadora.
+                    Nobru também firmou parcerias com marcas como Razer, TikTok, Red Bull e Samsung, se tornando um dos maiores influenciadores gamers do país.
+                </p>
+                <p>
+                    Fora dos jogos, ele demonstra orgulho de suas raízes, é torcedor apaixonado do <strong>Corinthians</strong> e frequentemente fala sobre sua família, fé e 
+                    superação. Nobru representa uma geração que encontrou nos jogos uma oportunidade de mudar de vida.
+                </p>
+                <p>
+                    Hoje, com apenas pouco mais de 20 anos, é referência no Brasil e no mundo — não apenas como jogador, mas como empresário, comunicador e exemplo 
+                    de perseverança. Sua trajetória inspira jovens de todas as periferias a acreditarem que é possível transformar sonhos em realidade através dos games.
+                </p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Galeria -->
+    <section id="galeria" class="py-5 bg-dark text-white">
+        <div class="container text-center">
+          <h2 class="fw-bold mb-4">Galeria</h2>
+          <div class="row g-4 justify-content-center">
+            <!-- Gerar 15 imagens com modais -->
+            <!-- Cada imagem precisa de um ID único para o modal -->
+            <!-- Imagem 1 -->
+            <div class="col-md-3">
+              <img src="https://th.bing.com/th/id/R.bda5bd83670c9ea65a039f4b20e36c8d?rik=g%2bUfsureMgqOLA&pid=ImgRaw&r=0"
+                   alt="Nobru jogando Free Fire"
+                   title="Nobru jogando Free Fire"
+                   class="img-fluid rounded-circle shadow"
+                   style="cursor:pointer"
+                   data-bs-toggle="modal"
+                   data-bs-target="#imgModal1">
+            </div>
+      
+            <!-- Repita para as outras imagens abaixo -->
+            <div class="col-md-3">
+              <img src="https://healthyceleb.com/wp-content/uploads/2022/09/Nobru-as-seen-in-a-selfie-that-was-taken-in-April-2022.jpg"
+                   alt="Nobru em selfie" title="Nobru em selfie"
+                   class="img-fluid rounded-circle shadow"
+                   style="cursor:pointer"
+                   data-bs-toggle="modal"
+                   data-bs-target="#imgModal2">
+            </div>
+      
+            <div class="col-md-3">
+              <img src="https://www.freefiremania.com.br/images/noticias/WhatsApp-Image-2022-01-05-at-22.07.20.jpeg"
+                   alt="Nobru comemorando" title="Nobru comemorando"
+                   class="img-fluid rounded-circle shadow"
+                   style="cursor:pointer"
+                   data-bs-toggle="modal"
+                   data-bs-target="#imgModal3">
+            </div>
+      
+            <div class="col-md-3">
+              <img src="https://observatoriodegames.uol.com.br/wp-content/uploads/2023/07/unnamed-1024x679.jpg"
+                   alt="Evento de esports" title="Evento de esports"
+                   class="img-fluid rounded-circle shadow"
+                   style="cursor:pointer"
+                   data-bs-toggle="modal"
+                   data-bs-target="#imgModal4">
+            </div>
+      
+            <div class="col-md-3">
+              <img src="https://cdn.ome.lt/4beW-6xMAFkyD23QEX4loUBGmNE=/770x0/smart/uploads/conteudo/fotos/nobru1.jpg"
+                   alt="Nobru em ação" title="Nobru em ação"
+                   class="img-fluid rounded-circle shadow"
+                   style="cursor:pointer"
+                   data-bs-toggle="modal"
+                   data-bs-target="#imgModal5">
+            </div>
+      
+            <div class="col-md-3">
+              <img src="https://tse1.explicit.bing.net/th/id/OIP.vuFaKcXdKhEbxoEyuVdUngHaEK?r=0&cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3"
+                   alt="Nobru com fãs" title="Nobru com fãs"
+                   class="img-fluid rounded-circle shadow"
+                   style="cursor:pointer"
+                   data-bs-toggle="modal"
+                   data-bs-target="#imgModal6">
+            </div>
+      
+            <div class="col-md-3">
+              <img src="https://static1-br.millenium.gg/articles/3/11/69/3/@/133817-copa-nobru-article_image_t-1.png"
+                   alt="Copa Nobru" title="Copa Nobru"
+                   class="img-fluid rounded-circle shadow"
+                   style="cursor:pointer"
+                   data-bs-toggle="modal"
+                   data-bs-target="#imgModal7">
+            </div>
+      
+            <div class="col-md-3">
+              <img src="https://tse2.mm.bing.net/th/id/OIP.iH5RlteXG-4wrUV9UX3UZwHaEI?r=0&cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3"
+                   alt="Nobru em estúdio" title="Nobru em estúdio"
+                   class="img-fluid rounded-circle shadow"
+                   style="cursor:pointer"
+                   data-bs-toggle="modal"
+                   data-bs-target="#imgModal8">
+            </div>
+      
+            <div class="col-md-3">
+              <img src="https://i.ytimg.com/vi/cZENhM6gZbE/maxresdefault.jpg"
+                   alt="Nobru entrevistado" title="Nobru entrevistado"
+                   class="img-fluid rounded-circle shadow"
+                   style="cursor:pointer"
+                   data-bs-toggle="modal"
+                   data-bs-target="#imgModal9">
+            </div>
+      
+            <div class="col-md-3">
+              <img src="https://www.freefiremania.com.br/prints/copa-nobru-2022-nobru-anuncia-o-retorno-da-cpn-e-4x4-presencial-na-bgs.png"
+                   alt="Copa Nobru 2022" title="Copa Nobru 2022"
+                   class="img-fluid rounded-circle shadow"
+                   style="cursor:pointer"
+                   data-bs-toggle="modal"
+                   data-bs-target="#imgModal10">
+            </div>
+      
+            <div class="col-md-3">
+              <img src="https://th.bing.com/th/id/R.c32e6e0c926b0582011d98857112b68d?rik=gXHut5%2btn6%2bqFA&pid=ImgRaw&r=0"
+                   alt="Nobru de terno" title="Nobru de terno"
+                   class="img-fluid rounded-circle shadow"
+                   style="cursor:pointer"
+                   data-bs-toggle="modal"
+                   data-bs-target="#imgModal11">
+            </div>
+      
+            <div class="col-md-3">
+              <img src="https://i.ytimg.com/vi/lqCWwavX5RU/maxresdefault.jpg"
+                   alt="Nobru em live" title="Nobru em live"
+                   class="img-fluid rounded-circle shadow"
+                   style="cursor:pointer"
+                   data-bs-toggle="modal"
+                   data-bs-target="#imgModal12">
+            </div>
+      
+            <div class="col-md-3">
+              <img src="https://tse1.mm.bing.net/th/id/OIP.K9Gy2dwRnb8rwnOTQ5ha2QHaIW?r=0&cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3"
+                   alt="Nobru estilo urbano" title="Nobru estilo urbano"
+                   class="img-fluid rounded-circle shadow"
+                   style="cursor:pointer"
+                   data-bs-toggle="modal"
+                   data-bs-target="#imgModal13">
+            </div>
+      
+            <div class="col-md-3">
+              <img src="https://s2.glbimg.com/VK0NBqIai1jsmI_ymvfDqiION34=/0x0:1575x1047/924x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2021/m/K/jJqtKcT3C66FZtBA1VTg/nobrunovo.jpg"
+                   alt="Nobru no palco" title="Nobru no palco"
+                   class="img-fluid rounded-circle shadow"
+                   style="cursor:pointer"
+                   data-bs-toggle="modal"
+                   data-bs-target="#imgModal14">
+            </div>
+      
+            <div class="col-md-3">
+              <img src="https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0106%2Fr798594_1280x720_16-9.png"
+                   alt="Nobru e o Corinthians" title="Nobru e o Corinthians"
+                   class="img-fluid rounded-circle shadow"
+                   style="cursor:pointer"
+                   data-bs-toggle="modal"
+                   data-bs-target="#imgModal15">
+            </div>
+          </div>
+        </div>
+
+      </section>
+      
+
+    <!-- Seção de Contato (opcional, você pode complementar depois) -->
+    <section id="contato" class="py-5 bg-light text-dark">
+        <div class="container">
+            <h2 class="text-center fw-bold">Entre em Contato</h2>
+            <p class="text-center">Em breve você poderá mandar mensagens diretamente por aqui!</p>
+        </div>
+    </section>
+</main>
+
+<footer class="bg-black text-white text-center py-3">
+    <p class="mb-0">&copy; 2025 - Site não-oficial do Nobru. Todos os direitos reservados.</p>
+</footer>
+
+<!-- Scripts -->
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
